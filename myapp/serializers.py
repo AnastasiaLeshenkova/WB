@@ -15,7 +15,7 @@ class UserSerializer(serializers.ModelSerializer):
     employee_details = serializers.SerializerMethodField()
     
     class Meta:
-        model = CustomUser  # ← ИСПОЛЬЗУЕМ КАСТОМНУЮ МОДЕЛЬ
+        model = CustomUser  
         fields = ['id', 'username', 'email', 'first_name', 'last_name', 
                  'phone', 'employee', 'employee_details', 'is_staff', 'is_active']
         read_only_fields = ['is_staff', 'is_active']
